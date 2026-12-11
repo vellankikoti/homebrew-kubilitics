@@ -10,8 +10,8 @@
 #   brew install --cask kubilitics
 
 cask "kubilitics" do
-  version "1.2.6"
-  sha256 "e34dcbcee7d9146679aedd223bc13fcae6ce1c2aeadccd66b930d3ca04415736"
+  version "1.2.8"
+  sha256 "f5b3d0249a90777205f1d38fb44c12d1fac224e06a18db522d65bac43acec273"
 
   url "https://github.com/vellankikoti/kubilitics/releases/download/v#{version}/Kubilitics_#{version}_universal.dmg"
   name "Kubilitics"
